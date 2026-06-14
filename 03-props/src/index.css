@@ -1,0 +1,55 @@
+*{
+  margin: 0;
+  padding :0;
+  box-sizing :border-box;
+  font-family: 'helvetica neue';
+
+}
+html,
+body {
+height: 100%;
+width: 100%;
+}
+body{
+  background-color: #111;
+}
+.parent{
+  padding: 20px;
+  display:flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.card{
+margin-left: 10px;
+margin-right: 10px;
+width:300px;
+border:1px solid white; 
+padding:20px;
+text-align:center;
+border-radius:10px;
+
+background-color:#222
+}
+.card p{
+  color: wheat;
+  margin:20px 0px
+}
+.card h1{
+  color: grey;
+}
+.card img{
+ height: 110px;
+ width:110px;
+ object-fit: cover;
+ border-radius: 40%;
+
+}
+.card button{
+  padding:10px 20px;
+  background-color: yellow;
+  color: black;
+  border:none;
+  border-radius:10px;  
+  
+}
+
